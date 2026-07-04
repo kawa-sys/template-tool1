@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>頼みごとテンプレ整形ツール</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div class="container">
+
+    <h2>頼みごとテンプレ整形ツール</h2>
+    <p class="note">※入力した文章は変更されず、そのまま整形されます</p>
+    <p class="note">整形ボタンを押してから、保存したい形式を選択してください</p>
+
+    <label>困っていること</label>
+    <textarea id="input1" placeholder="どんなことに困ってる？（例：これの準備まで手が回らない！）"></textarea>
+
+    <label>頼みたいこと</label>
+    <textarea id="input2" placeholder="どんなことをやってもらったら、楽になる？（例：これの資料をつくってほしい！）"></textarea>
+
+  <label>困っているレベル</label>
+  <select id="level">
+    <option value="1">🤨少しは余裕あり</option>
+    <option value="2">😕なんとかやっている</option>
+    <option value="3">😣ちょっと困っている</option>
+    <option value="4">😵かなり困っている</option>
+    <option value="5">😰とっても困っている</option>
+  </select>
+
+    <div class="button-row">
+      <button onclick="generate()">整形する</button>
+      <button onclick="downloadPNG()">PNG</button>
+      <button onclick="downloadJPG()">JPEG</button>
+      <button onclick="downloadPDF()">PDF</button>
+    </div>
+
+    <div id="capture">
+      <h1 class="title">頼みごとテンプレ整形ツール</h1>
+      <div id="output"></div>
+    </div>
+
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
